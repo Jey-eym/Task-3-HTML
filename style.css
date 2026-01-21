@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.resume {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+
+.header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    position: relative;
+}
+
+.social-icons {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    text-decoration: none;
+    border-radius: 50%;
+    font-size: 24px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+    background: rgba(255, 255, 255, 0.4);
+    transform: scale(1.1);
+}
+
+.header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 1em;
+    opacity: 0.9;
+}
+
+.about-container {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin: 30px;
+}
+
+.about-image {
+    flex: 0 0 30%;
+    text-align: center;
+}
+
+.about-image img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #667eea;
+}
+
+.about-text {
+    flex: 1;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #667eea;
+    margin: 30px 30px 15px 30px;
+    border-bottom: 3px solid #667eea;
+    padding-bottom: 10px;
+}
+
+.item-detail {
+    margin: 0 30px 30px 30px;
+    color: #555;
+    line-height: 1.8;
+}
+
+.item-detail img {
+    border-radius: 8px;
+}
+
+.item-detail p {
+    margin-bottom: 10px;
+}
+
+.item-detail strong {
+    color: #333;
+}
+
+.skills-list {
+    margin: 0 30px 30px 60px;
+    color: #555;
+}
+
+.skills-list li {
+    margin-bottom: 10px;
+    line-height: 1.8;
+}
+
+.item {
+    margin: 0 30px 30px 30px;
+}
